@@ -1,0 +1,18 @@
+# Phishing Email Detection System
+# PhD Dissertation Implementation
+# Dependencies
+
+# Core ML libraries
+scikit-learn==1.3.2
+numpy==1.26.2
+pandas==2.1.3
+
+# NLP preprocessing
+nltk==3.8.1
+
+# Web interface
+streamlit==1.29.0
+
+# Utilities
+python-dateutil==2.8.2
+joblib==1.3.2
